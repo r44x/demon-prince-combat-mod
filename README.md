@@ -1,4 +1,4 @@
-# DisgaeaQoLMod
+# Demon Prince Combat Mod
 
 Quality-of-life mod for **Disgaea PC** (Steam). It adds a **Mod Page** to the in-game Options menu:
 
